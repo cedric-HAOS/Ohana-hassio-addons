@@ -1,7 +1,7 @@
 ---
 name: teleinfo2mqtt Ohana
 image: ghcr.io/cedric-haos/teleinfo2mqtt-ohana
-version: 9.0.6-ohana.3
+version: 9.0.6-ohana.4
 slug: teleinfo2mqtt_ohana
 description: Téléinformation série vers MQTT et Ohana-Agent
 arch:

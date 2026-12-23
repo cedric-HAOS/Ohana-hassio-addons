@@ -1,5 +1,14 @@
 # Changelog
 
+## 9.0.6-ohana.4
+
+- Image basée sur Node.js 22 (maintenu jusqu'en avril 2027) au lieu de Node.js 18,
+  qui ne reçoit plus de correctifs de sécurité depuis avril 2025. Les tests
+  tournent désormais avec la même version que l'image. Node.js 24 ne fournit plus
+  d'image Alpine pour armhf et armv7.
+- Documentation : l'entrée « Linky » de la barre latérale est à activer sur la page
+  de l'add-on.
+
 ## 9.0.6-ohana.3
 
 - Ajout d'un panneau « Linky » dans la barre latérale de Home Assistant

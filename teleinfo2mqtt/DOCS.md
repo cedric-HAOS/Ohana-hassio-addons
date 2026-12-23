@@ -16,8 +16,11 @@ broker est indisponible et poursuit l’envoi direct vers Ohana-Agent.
 
 ## Panneau Home Assistant
 
-L'add-on ajoute l'entrée « Linky » dans la barre latérale de Home Assistant
-(Ingress : aucun port n'est exposé sur le réseau). Elle affiche :
+L'add-on propose un panneau « Linky » (Ingress : aucun port n'est exposé sur le
+réseau). Il s'ouvre par le bouton « Ouvrir l'interface Web » de la page de
+l'add-on. Pour l'ajouter à la barre latérale, activer « Afficher dans la barre
+latérale » sur cette même page : Home Assistant désactive cette option par
+défaut et elle ne peut pas être imposée par l'add-on. Le panneau affiche :
 
 - le port série et la dernière trame lue ;
 - pour chaque sortie (INFRA-01 Ohana-Agent, HA-01 broker MQTT) : état, date et
